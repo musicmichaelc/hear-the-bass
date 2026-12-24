@@ -61,7 +61,7 @@ if(CMAKE_SYSTEM_NAME STREQUAL "Windows")
 endif()
 
 # Adds a plugin target.
-set(TREMOLO_PLUGIN_NAME "Hear the Bass")
+set(TREMOLO_PLUGIN_NAME "hear-the-bass")
 juce_add_plugin(
   TremoloCoursePlugin
   PRODUCT_NAME
@@ -69,9 +69,9 @@ juce_add_plugin(
   VERSION
     0.0.0
   COMPANY_NAME
-    "Michael Christensen"
+    "musicmichaelc"
   PLUGIN_MANUFACTURER_CODE
-    Mmac
+    Mumc
   PLUGIN_CODE
     Htbp
   FORMATS
